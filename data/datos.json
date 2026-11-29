@@ -1,0 +1,166 @@
+{
+  "evento": {
+    "nombre": "Ateneo de Residencia TIC 2026",
+    "subtitulo": "Profesorado de Educación Secundaria en Tecnologías de la Información y la Comunicación",
+    "institucion": "IES N.º 9 «Juana Azurduy»",
+    "organizadores": "Estudiantes residentes de 4.º año",
+    "fechaISO": "2026-12-04T13:15:00-03:00",
+    "fechaTexto": "Viernes 4 de diciembre de 2026",
+    "horaTexto": "De 13:15 a 17:00 hs",
+    "lugar": "IES N.º 9 «Juana Azurduy» — San Pedro de Jujuy",
+    "coordenadas": "-24.2452793, -64.8829498",
+    "mapsUrl": "https://maps.app.goo.gl/TCKmpJyM82p8ZZG89",
+    "landingUrl": "https://sebasrs79.github.io/tic-ies9/",
+    "mensajeWhatsapp": "¡Te invito al Ateneo de Residencia TIC 2026! Viernes 4 de diciembre, de 13:15 a 17:00 hs, en el IES N.º 9 «Juana Azurduy», San Pedro de Jujuy. Mirá la invitación completa: https://sebasrs79.github.io/ateneo-tic-2026/"
+  },
+  "cronograma": [
+    {
+      "hora": "13:15 hs",
+      "tipo": "institucional",
+      "etiqueta": "Recepción",
+      "titulo": "Recepción y muestra de carpetas de campo",
+      "detalle": "Recepción de los participantes y muestra de las carpetas de campo correspondientes a las distintas instancias del trayecto de residencia."
+    },
+    {
+      "hora": "13:30 hs",
+      "tipo": "institucional",
+      "etiqueta": "Apertura",
+      "titulo": "Apertura del ateneo de Residencia",
+      "detalle": "Apertura del ateneo de Residencia y palabras de bienvenida."
+    },
+    {
+      "hora": "13:45 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 1",
+      "titulo": "Evaluar en la enseñanza de las TIC",
+      "detalle": "Criterios, instrumentos y retroalimentación en tres escuelas de Jujuy.",
+      "expositores": [
+        { "nombre": "Bruno Vega", "foto": "assets/alumnos/bruno_vega.jpeg" },
+        { "nombre": "Abigail Diaz", "foto": "assets/alumnos/abigail_diaz.jpeg" }
+      ]
+    },
+    {
+      "hora": "14:00 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 2",
+      "titulo": "Sujetos de aprendizaje y contexto institucional",
+      "detalle": "Sujetos de aprendizaje y contexto institucional en la residencia de TIC.",
+      "expositores": [
+        { "nombre": "Claudio Rodriguez", "foto": "assets/alumnos/claudio_rodriguez.jpeg" },
+        { "nombre": "Cristian Dominguez", "foto": "assets/alumnos/cristian_dominguez.jpeg" }
+      ]
+    },
+    {
+      "hora": "14:15 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 3",
+      "titulo": "El arte de enseñar",
+      "detalle": "Entre decisiones, desafíos y aprendizajes.",
+      "expositores": [
+        { "nombre": "Rocío Vázquez", "foto": "assets/alumnos/rocio_vazquez.jpeg" },
+        { "nombre": "Sofía Cruz", "foto": "assets/alumnos/sofia_cruz.jpeg" }
+      ]
+    },
+    {
+      "hora": "14:30 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 4",
+      "titulo": "Estrategias didácticas para la enseñanza de las TICs",
+      "detalle": "Presentación del informe de estrategias didácticas aplicadas en la práctica.",
+      "expositores": [
+        { "nombre": "Maria Giron", "foto": "assets/alumnos/maria_giron.jpeg" },
+        { "nombre": "Paola Nogales", "foto": "assets/alumnos/paola_nogales.jpeg" }
+      ]
+    },
+    {
+      "hora": "14:45 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 5",
+      "titulo": "Inclusión educativa y accesibilidad tecnológica",
+      "detalle": "Experiencias y abordajes inclusivos mediados por TIC en el aula.",
+      "expositores": [
+        { "nombre": "Lina Ruiz", "foto": "assets/alumnos/lina_ruiz.jpeg" },
+        { "nombre": "Silvina Ruiz", "foto": "assets/alumnos/silvina_ruiz.jpeg" }
+      ]
+    },
+    {
+      "hora": "15:00 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 6",
+      "titulo": "Recursos didácticos de las TICs",
+      "detalle": "Selección, diseño e integración pedagógica de recursos digitales.",
+      "expositores": [
+        { "nombre": "Soledad Gutierrez", "foto": "assets/alumnos/soledad_gutierrez.jpeg" }
+      ]
+    },
+    {
+      "hora": "15:15 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 7",
+      "titulo": "Momentos de la clase en la enseñanza de las TICs",
+      "detalle": "Organización, dinámica y secuencia didáctica en las clases de TIC.",
+      "expositores": [
+        { "nombre": "Sebastián Saldías", "foto": "assets/alumnos/sebastian_saldias.jpeg" },
+        { "nombre": "Adriana Miranda", "foto": "assets/alumnos/adriana_miranda.jpeg" }
+      ]
+    },
+    {
+      "hora": "15:30 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 8",
+      "titulo": "Vínculo pedagógico y construcción de la autoridad docente",
+      "detalle": "Reflexiones sobre el encuentro educativo y la autoridad pedagógica.",
+      "expositores": [
+        { "nombre": "Paola Vara", "foto": "assets/alumnos/paola_vara.jpeg" },
+        { "nombre": "Amanda Condori", "foto": "assets/alumnos/amanda_condori.jpeg" }
+      ]
+    },
+    {
+      "hora": "15:45 hs",
+      "tipo": "informe",
+      "etiqueta": "Informe 9",
+      "titulo": "El rol docente en el formato de clase-taller",
+      "detalle": "Prácticas, acompañamiento y mediación en modalidad taller.",
+      "expositores": [
+        { "nombre": "Omar Paredes", "foto": "assets/alumnos/omar_paredes.jpeg" },
+        { "nombre": "Anahí Cano", "foto": "assets/alumnos/anahi_cano.jpeg" }
+      ]
+    },
+    {
+      "hora": "16:00 a 16:20 hs",
+      "tipo": "institucional",
+      "etiqueta": "Reflexión",
+      "titulo": "Espacio de intercambio y reflexión colectiva",
+      "detalle": "Diálogo abierto sobre los aprendizajes y experiencias construidas durante el trayecto."
+    },
+    {
+      "hora": "16:20 a 17:00 hs",
+      "tipo": "institucional",
+      "etiqueta": "Cierre",
+      "titulo": "Palabras de cierre, presentes y brindis",
+      "detalle": "Palabras de cierre, entrega de presentes conmemorativos y brindis de camaradería."
+    }
+  ],
+  "carrusel": [
+    { "src": "assets/momentos/momento-01.jpg", "alt": "Momento de la carrera 1" },
+    { "src": "assets/momentos/momento-02.jpg", "alt": "Momento de la carrera 2" },
+    { "src": "assets/momentos/momento-03.jpg", "alt": "Momento de la carrera 3" },
+    { "src": "assets/momentos/momento-04.jpg", "alt": "Momento de la carrera 4" },
+    { "src": "assets/momentos/momento-05.jpg", "alt": "Momento de la carrera 5" },
+    { "src": "assets/momentos/momento-06.jpg", "alt": "Momento de la carrera 6" },
+    { "src": "assets/momentos/momento-07.jpg", "alt": "Momento de la carrera 7" },
+    { "src": "assets/momentos/momento-08.jpg", "alt": "Momento de la carrera 8" },
+    { "src": "assets/momentos/momento-09.jpg", "alt": "Momento de la carrera 9" },
+    { "src": "assets/momentos/momento-10.jpg", "alt": "Momento de la carrera 10" },
+    { "src": "assets/momentos/momento-11.jpg", "alt": "Momento de la carrera 11" },
+    { "src": "assets/momentos/momento-12.jpg", "alt": "Momento de la carrera 12" },
+    { "src": "assets/momentos/momento-13.jpg", "alt": "Momento de la carrera 13" },
+    { "src": "assets/momentos/momento-14.jpg", "alt": "Momento de la carrera 14" },
+    { "src": "assets/momentos/momento-15.jpg", "alt": "Momento de la carrera 15" },
+    { "src": "assets/momentos/momento-16.jpg", "alt": "Momento de la carrera 16" },
+    { "src": "assets/momentos/momento-17.jpg", "alt": "Momento de la carrera 17" },
+    { "src": "assets/momentos/momento-18.jpg", "alt": "Momento de la carrera 18" },
+    { "src": "assets/momentos/momento-19.jpg", "alt": "Momento de la carrera 19" },
+    { "src": "assets/momentos/momento-20.jpg", "alt": "Momento de la carrera 20" }
+  ]
+}
