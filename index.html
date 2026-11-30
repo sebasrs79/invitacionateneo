@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060b18">
+<title>Ateneo de Residencia TIC 2026 · IES N.º 9 «Juana Azurduy»</title>
+<meta name="description" content="Viernes 4 de diciembre de 2026 · 13:15 a 17:00 hs · IES N.º 9 «Juana Azurduy», San Pedro de Jujuy. Invitación oficial al Ateneo de Residencia de 4.º año del Profesorado de TIC.">
+<link rel="canonical" href="https://sebasrs79.github.io/invitacionateneo/">
+
+<!-- Favicon & App Icons -->
+<link rel="icon" type="image/png" href="assets/IconoTic.png">
+<link rel="apple-touch-icon" href="assets/IconoTic.png">
+
+<!-- Open Graph / WhatsApp / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Profesorado de TIC · IES N.º 9">
+<meta property="og:url" content="https://sebasrs79.github.io/invitacionateneo/">
+<meta property="og:title" content="Ateneo de Residencia TIC 2026 · IES N.º 9 «Juana Azurduy»">
+<meta property="og:description" content="Viernes 4 de diciembre · 13:15 a 17:00 hs · San Pedro de Jujuy. Invitación oficial de los estudiantes residentes de 4.º año del Profesorado de TIC.">
+<meta property="og:image" content="https://sebasrs79.github.io/invitacionateneo/assets/IconoTic.png">
+<meta property="og:image:secure_url" content="https://sebasrs79.github.io/invitacionateneo/assets/IconoTic.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Logo oficial del Profesorado en Educación Secundaria en TIC — IES N.º 9 Juana Azurduy">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ateneo de Residencia TIC 2026 · IES N.º 9">
+<meta name="twitter:description" content="Viernes 4 de diciembre · 13:15 a 17:00 hs · San Pedro de Jujuy. Te invitamos al cierre de Residencia de 4.º año del Profesorado de TIC.">
+<meta name="twitter:image" content="https://sebasrs79.github.io/invitacionateneo/assets/IconoTic.png">
+
+<!-- Tipografía profesional con fallback offline instantáneo -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css?v=5">
+<script defer src="Js/script.js?v=5"></script>
+</head>
+<body>
+
+<div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+<!-- HEADER FLOTANTE -->
+<header class="site-header" id="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="#inicio">
+      <div class="brand-logos">
+        <img src="assets/IconoTic.png" alt="Logo TIC" width="40" height="40">
+        <img src="assets/logo-ies9.webp" alt="Escudo IES N.º 9 Juana Azurduy" width="40" height="40" class="logo-ies-pill">
+      </div>
+      <div class="brand-text">
+        <strong>ATENEO TIC <em>2026</em></strong>
+        <small>IES N.º 9 «JUANA AZURDUY»</small>
+      </div>
+    </a>
+
+    <button class="menu-toggle" id="btn-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="nav-menu" aria-label="Navegación principal">
+      <a href="#que-es">El Ateneo</a>
+      <a href="#cronograma">Cronograma</a>
+      <a href="#fotos">Momentos</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#qr" class="nav-cta">Conocé TIC</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- ==================== 1. HERO CINEMATOGRÁFICO (FOTO GRUPAL ARRIBA + TÍTULO DEBAJO) ==================== -->
+  <section class="band-hero" aria-labelledby="titulo-hero">
+    <canvas id="particulas" aria-hidden="true"></canvas>
+    <div class="hero-glow glow-red" aria-hidden="true"></div>
+    <div class="hero-glow glow-cyan" aria-hidden="true"></div>
+
+    <div class="wrap hero-inner">
+      <!-- PORTADA GRUPAL PRIMERO -->
+      <div class="hero-stage reveal">
+        <div class="portada-frame tilt" id="portada-card">
+          <div class="portada-media">
+            <img src="assets/portada-grupal.jpg" alt="Foto grupal de los estudiantes residentes de 4.º año del Profesorado de TIC" width="1280" height="720">
+            <div class="portada-overlay"></div>
+          </div>
+
+          <div class="portada-badges-top">
+            <div class="logo-chip">
+              <img src="assets/IconoTic.png" alt="Logo oficial TIC" width="44" height="44">
+              <span>Profesorado TIC</span>
+            </div>
+            <div class="logo-chip logo-chip-light">
+              <img src="assets/logo-ies9.webp" alt="Escudo IES N.º 9 Juana Azurduy" width="44" height="44">
+              <span>IES N.º 9</span>
+            </div>
+          </div>
+
+          <div class="portada-caption">
+            <span class="caption-tag">Promoción 2026 · San Pedro de Jujuy</span>
+            <p>Estudiantes residentes de 4.º año compartiendo aprendizajes, experiencias y saberes construidos en las aulas.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TODO EL TÍTULO DEBAJO DE LA FOTO -->
+      <div class="hero-top reveal delay-1">
+        <h1 id="titulo-hero" class="hero-title">
+          Ateneo de Residencia <span class="text-gradient">TIC 2026</span>
+        </h1>
+        <p class="hero-lead">
+          Cierre del trayecto de formación docente inicial · Profesorado de Educación Secundaria en Tecnologías de la Información y la Comunicación
+        </p>
+      </div>
+
+      <!-- DATOS CLAVE + COMPARTIR -->
+      <div class="hero-meta reveal delay-2">
+        <div class="meta-pills">
+          <span class="meta-pill"><span>📅</span> <strong data-fecha>Viernes 4 de diciembre de 2026</strong></span>
+          <span class="meta-pill"><span>🕐</span> <strong data-hora>De 13:15 a 17:00 hs</strong></span>
+          <span class="meta-pill"><span>📍</span> <strong data-lugar>IES N.º 9 «Juana Azurduy» — San Pedro de Jujuy</strong></span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-wa" id="btn-whatsapp" href="#" target="_blank" rel="noopener">
+            Compartir por WhatsApp 💬
+          </a>
+        </div>
+      </div>
+
+      <!-- CUENTA REGRESIVA -->
+      <div class="countdown-box reveal delay-3" role="timer" aria-label="Cuenta regresiva para el ateneo">
+        <div class="countdown-grid">
+          <div class="cd-item"><strong id="cd-dias">--</strong><span>Días</span></div>
+          <div class="cd-item"><strong id="cd-horas">--</strong><span>Horas</span></div>
+          <div class="cd-item"><strong id="cd-min">--</strong><span>Minutos</span></div>
+          <div class="cd-item cd-accent"><strong id="cd-seg">--</strong><span>Segundos</span></div>
+        </div>
+        <div class="countdown-foot">
+          <p id="countdown-estado">Cuenta regresiva para el inicio de la jornada.</p>
+          <a id="btn-cal-google" href="#" target="_blank" rel="noopener">Agregar a Google Calendar ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Divisor curvo hacia banda clara -->
+    <div class="wave-divider wave-to-light" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,36 C360,98 1080,-12 1440,56 L1440,90 L0,90 Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 2. EL ATENEO + ROBO TIC 1 (BANDA CLARA) ==================== -->
+  <section id="que-es" class="band-light">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-content reveal-left">
+          <span class="eyebrow eyebrow-red">Instancia de cierre · Residencia</span>
+          <h2 class="title-dark">Un espacio para compartir <span>saberes y tecnología</span></h2>
+          <p class="lead-dark">
+            El Ateneo de Residencia reúne a estudiantes de 4.º año, docentes formadores y autoridades para socializar las experiencias pedagógicas vividas en las escuelas secundarias de Jujuy.
+          </p>
+
+          <blockquote class="formal-invite">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>
+              En esta oportunidad, hacemos extensiva la invitación a las autoridades de la institución a acompañarnos en esta significativa instancia de cierre del trayecto de formación docente inicial, en la que los estudiantes residentes podrán compartir los aprendizajes, las experiencias y los saberes construidos a lo largo de sus prácticas.
+            </p>
+          </blockquote>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <span class="pillar-icon">📂</span>
+              <div>
+                <strong>Carpetas de campo</strong>
+                <p>Muestra del recorrido completo de prácticas y residencia.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon">🎓</span>
+              <div>
+                <strong>9 Informes de residencia</strong>
+                <p>Evaluación, inclusión, estrategias, recursos y rol docente en TIC.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon">💬</span>
+              <div>
+                <strong>Reflexión colectiva</strong>
+                <p>Intercambio abierto sobre desafíos reales en el aula.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon">🥂</span>
+              <div>
+                <strong>Cierre y brindis</strong>
+                <p>Entrega de presentes conmemorativos y camaradería.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-mascot reveal-right">
+          <div class="mascot-stage">
+            <div class="mascot-halo" aria-hidden="true"></div>
+            <img src="assets/robo%20tic%201.png" alt="Mascota Robo TIC trabajando con notebook" class="mascot-img flotar-suave" width="420" height="420">
+            <div class="mascot-shadow" aria-hidden="true"></div>
+            <div class="mascot-chip">
+              <img src="assets/IconoTic.png" alt="" width="28" height="28">
+              <span>Innovación · Pedagogía · TIC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Divisor curvo hacia cronograma oscuro -->
+    <div class="wave-divider wave-to-indigo" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,52 C420,-10 1020,96 1440,28 L1440,90 L0,90 Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 3. CRONOGRAMA INTERACTIVO CON EXPOSITORES (AZUL PROFUNDO) ==================== -->
+  <section id="cronograma" class="band-timeline">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow-cyan">Cronograma tentativo · 13:15 a 17:00 hs</span>
+        <h2>Así viviremos <span>la jornada</span></h2>
+        <p class="sub-center">Conocé los horarios y las duplas de residentes que expondrán cada informe. Tocá una foto para ampliarla.</p>
+      </div>
+
+      <div class="filter-bar reveal" id="filtros-cronograma" role="tablist" aria-label="Filtrar cronograma">
+        <button class="filter-btn activo" type="button" data-filtro="todos" role="tab" aria-selected="true">Toda la jornada (13)</button>
+        <button class="filter-btn" type="button" data-filtro="informe" role="tab" aria-selected="false">Presentación de informes (9)</button>
+        <button class="filter-btn" type="button" data-filtro="institucional" role="tab" aria-selected="false">Apertura y cierre (4)</button>
+      </div>
+
+      <div class="timeline-shell" id="timeline-wrap">
+        <div class="timeline-rail" aria-hidden="true">
+          <div class="timeline-fill" id="timeline-fill"></div>
+        </div>
+        <ol class="timeline-list" id="lista-cronograma"></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CARRUSEL 3D DE MOMENTOS EN LA CARRERA (ESCENARIO CRIMSON/DARK) ==================== -->
+  <section id="fotos" class="band-stage">
+    <div class="stage-spotlight" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow-red-bright">Nuestro recorrido · Profesorado TIC</span>
+        <h2>Momentos de <span>la carrera</span></h2>
+        <p class="sub-center">Cursadas, talleres, proyectos y vivencias compartidas camino a la graduación. Deslizá o tocá la foto central para ampliarla.</p>
+      </div>
+
+      <div class="carrusel-wrap reveal" id="carrusel-wrap">
+        <div class="carrusel" id="carrusel"></div>
+      </div>
+
+      <div class="carrusel-ui reveal">
+        <button class="ctrl-btn" id="btn-prev" type="button" aria-label="Foto anterior">‹</button>
+        <div class="carrusel-progress-box">
+          <div class="carrusel-track">
+            <div class="carrusel-barra" id="carrusel-barra"></div>
+          </div>
+          <p class="carrusel-estado" id="carrusel-estado">01 / 20 · Tocá la foto central para ampliar</p>
+        </div>
+        <button class="ctrl-btn" id="btn-next" type="button" aria-label="Foto siguiente">›</button>
+      </div>
+    </div>
+
+    <!-- Divisor curvo hacia ubicación clara -->
+    <div class="wave-divider wave-to-light" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,24 C440,94 980,0 1440,60 L1440,90 L0,90 Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 5. UBICACIÓN (BANDA CLARA) ==================== -->
+  <section id="ubicacion" class="band-light band-ubicacion">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow-red">Sede del encuentro</span>
+        <h2 class="title-dark">Te esperamos en el <span>IES N.º 9</span></h2>
+        <p class="sub-center sub-dark">San Pedro de Jujuy · Provincia de Jujuy, Argentina.</p>
+      </div>
+
+      <div class="location-grid">
+        <a class="map-card tilt reveal-left" data-maps href="https://maps.app.goo.gl/TCKmpJyM82p8ZZG89" target="_blank" rel="noopener">
+          <img src="assets/ies9.jpg" alt="Edificio del IES N.º 9 Juana Azurduy en San Pedro de Jujuy" width="1200" height="500">
+          <span class="map-badge">Abrir ubicación en Google Maps ↗</span>
+        </a>
+
+        <div class="info-card-light reveal-right">
+          <div class="info-card-head">
+            <img src="assets/logo-ies9.webp" alt="Escudo IES N.º 9 Juana Azurduy" width="60" height="60">
+            <div>
+              <strong data-lugar>IES N.º 9 «Juana Azurduy» — San Pedro de Jujuy</strong>
+              <span>Instituto de Educación Superior</span>
+            </div>
+          </div>
+
+          <ul class="info-list">
+            <li>
+              <span class="info-ico">📅</span>
+              <div><small>Fecha</small><strong data-fecha>Viernes 4 de diciembre de 2026</strong></div>
+            </li>
+            <li>
+              <span class="info-ico">🕐</span>
+              <div><small>Horario</small><strong data-hora>De 13:15 a 17:00 hs</strong></div>
+            </li>
+            <li>
+              <span class="info-ico">🧭</span>
+              <div><small>Coordenadas GPS</small><strong>-24.2452793, -64.8829498</strong></div>
+            </li>
+          </ul>
+
+          <div class="info-actions">
+            <a class="btn btn-primary btn-shine" data-maps href="https://maps.app.goo.gl/TCKmpJyM82p8ZZG89" target="_blank" rel="noopener">
+              Cómo llegar en Maps ↗
+            </a>
+            <button class="btn btn-outline-dark" id="btn-copiar-coords" type="button">
+              Copiar coordenadas 📋
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Divisor curvo hacia banda QR oscura -->
+    <div class="wave-divider wave-to-qr" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,58 C380,0 1060,92 1440,22 L1440,90 L0,90 Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 6. QR + ROBO TIC 2 (BANDA TECH FINAL) ==================== -->
+  <section id="qr" class="band-qr">
+    <div class="wrap">
+      <div class="qr-panel reveal">
+        <div class="qr-card-wrap">
+          <div class="qr-frame">
+            <div class="qr-laser" aria-hidden="true"></div>
+            <img src="assets/qr-landing.png" alt="Código QR de la landing informativa de la carrera TIC">
+          </div>
+          <span class="qr-hint">Escaneá con la cámara de tu celular</span>
+        </div>
+
+        <div class="qr-info">
+          <span class="eyebrow eyebrow-cyan">Seguí explorando</span>
+          <h2>Conocé la <span>carrera TIC</span></h2>
+          <p>
+            Accedé a nuestra página informativa oficial con el plan de estudios, correlatividades, perfil del egresado e inscripciones del Profesorado de TIC en el IES N.º 9.
+          </p>
+          <div class="qr-btns">
+            <a class="btn btn-cyan btn-shine" id="link-landing" href="https://sebasrs79.github.io/tic-ies9/" target="_blank" rel="noopener">
+              Visitar landing TIC ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="qr-mascot">
+          <img src="assets/robo%20tic%202.png" alt="Mascota Robo TIC aprendiendo con notebook y libros" class="flotar-suave delay-float" width="320" height="320">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- BOTÓN FLOTANTE -->
+<a class="flotante" data-maps href="https://maps.app.goo.gl/TCKmpJyM82p8ZZG89" target="_blank" rel="noopener" aria-label="Cómo llegar al IES N.º 9">
+  📍 <span>Cómo llegar</span>
+</a>
+
+<!-- LIGHTBOX CON NAVEGACIÓN -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de foto ampliada">
+  <button class="lb-close" id="lightbox-cerrar" type="button" aria-label="Cerrar visor">✕</button>
+  <button class="lb-nav lb-prev" id="lightbox-prev" type="button" aria-label="Foto anterior">‹</button>
+  <figure class="lb-figure">
+    <img id="lightbox-img" src="" alt="">
+    <figcaption>
+      <strong id="lightbox-titulo"></strong>
+      <p id="lightbox-texto"></p>
+      <span id="lightbox-contador"></span>
+    </figcaption>
+  </figure>
+  <button class="lb-nav lb-next" id="lightbox-next" type="button" aria-label="Foto siguiente">›</button>
+</div>
+
+<!-- NOTIFICACIÓN TOAST -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-logos">
+      <img src="assets/logo-ies9.webp" alt="Escudo IES N.º 9 Juana Azurduy" class="footer-logo-ies">
+      <div class="footer-logo-box dark-box"><img src="assets/IconoTic.png" alt="Logo oficial Profesorado TIC"></div>
+    </div>
+    <p class="footer-title">Ateneo de Residencia TIC 2026 · 4.º Año</p>
+    <p class="footer-sub">IES N.º 9 «Juana Azurduy» · San Pedro de Jujuy · Viernes 4 de diciembre de 2026, de 13:15 a 17:00 hs</p>
+    <small>Profesorado de Educación Secundaria en Tecnologías de la Información y la Comunicación</small>
+  </div>
+</footer>
+
+</body>
+</html>
