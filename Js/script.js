@@ -25,11 +25,11 @@ const RESPALDO = {
     },
     {
       hora: "13:45 hs", tipo: "informe", etiqueta: "Informe 1",
-      titulo: "Evaluar en la enseñanza de las TIC",
+      titulo: "Evaluación en la enseñanza de las TIC",
       detalle: "Criterios, instrumentos y retroalimentación en tres escuelas de Jujuy.",
       expositores: [
         { nombre: "Bruno Vega", foto: "assets/alumnos/bruno_vega.jpeg" },
-        { nombre: "Abigail Diaz", foto: "assets/alumnos/abigail_diaz.jpeg" }
+        { nombre: "Abigail Díaz", foto: "assets/alumnos/abigail_diaz.jpeg" }
       ]
     },
     {
@@ -37,26 +37,25 @@ const RESPALDO = {
       titulo: "Sujetos de aprendizaje y contexto institucional",
       detalle: "Sujetos de aprendizaje y contexto institucional en la residencia de TIC.",
       expositores: [
-        { nombre: "Claudio Rodriguez", foto: "assets/alumnos/claudio_rodriguez.jpeg" },
-        { nombre: "Cristian Dominguez", foto: "assets/alumnos/cristian_dominguez.jpeg" }
+        { nombre: "Claudio Rodríguez", foto: "assets/alumnos/claudio_rodriguez.jpeg" },
+        { nombre: "Cristian Domínguez", foto: "assets/alumnos/cristian_dominguez.jpeg" }
       ]
     },
     {
       hora: "14:15 hs", tipo: "informe", etiqueta: "Informe 3",
-      titulo: "El arte de enseñar",
-      detalle: "Entre decisiones, desafíos y aprendizajes.",
+      titulo: "El rol docente en el formato de clase-taller",
+      detalle: "Prácticas, acompañamiento y mediación en modalidad taller.",
       expositores: [
-        { nombre: "Rocío Vázquez", foto: "assets/alumnos/rocio_vazquez.jpeg" },
-        { nombre: "Sofía Cruz", foto: "assets/alumnos/sofia_cruz.jpeg" }
+        { nombre: "Paola Vara", foto: "assets/alumnos/paola_vara.jpeg" },
+        { nombre: "Amanda Condori", foto: "assets/alumnos/amanda_condori.jpeg" }
       ]
     },
     {
       hora: "14:30 hs", tipo: "informe", etiqueta: "Informe 4",
-      titulo: "Estrategias didácticas para la enseñanza de las TICs",
+      titulo: "Estrategias didácticas para la enseñanza de las TIC",
       detalle: "Presentación del informe de estrategias didácticas aplicadas en la práctica.",
       expositores: [
-        { nombre: "Maria Giron", foto: "assets/alumnos/maria_giron.jpeg" },
-        { nombre: "Paola Nogales", foto: "assets/alumnos/Paola_Nogales.jpeg" }
+        { nombre: "María Girón", foto: "assets/alumnos/maria_giron.jpeg" }
       ]
     },
     {
@@ -64,21 +63,21 @@ const RESPALDO = {
       titulo: "Inclusión educativa y accesibilidad tecnológica",
       detalle: "Experiencias y abordajes inclusivos mediados por TIC en el aula.",
       expositores: [
-        { nombre: "Lina Ruiz", foto: "assets/alumnos/Lina_Ruiz.jpeg" },
+        { nombre: "Fabiola Ruiz", foto: "assets/alumnos/Lina_Ruiz.jpeg" },
         { nombre: "Silvina Ruiz", foto: "assets/alumnos/silvina_ruiz.jpeg" }
       ]
     },
     {
       hora: "15:00 hs", tipo: "informe", etiqueta: "Informe 6",
-      titulo: "Recursos didácticos de las TICs",
+      titulo: "Recursos didácticos de las TIC",
       detalle: "Selección, diseño e integración pedagógica de recursos digitales.",
       expositores: [
-        { nombre: "Soledad Gutierrez", foto: "assets/alumnos/Soledad_Gutierrez.jpeg" }
+        { nombre: "Soledad Gutiérrez", foto: "assets/alumnos/Soledad_Gutierrez.jpeg" }
       ]
     },
     {
       hora: "15:15 hs", tipo: "informe", etiqueta: "Informe 7",
-      titulo: "Momentos de la clase en la enseñanza de las TICs",
+      titulo: "Momentos de la clase en la enseñanza de las TIC",
       detalle: "Organización, dinámica y secuencia didáctica en las clases de TIC.",
       expositores: [
         { nombre: "Sebastián Saldías", foto: "assets/alumnos/sebastian_saldias.jpeg" },
@@ -90,8 +89,8 @@ const RESPALDO = {
       titulo: "Vínculo pedagógico y construcción de la autoridad docente",
       detalle: "Reflexiones sobre el encuentro educativo y la autoridad pedagógica.",
       expositores: [
-        { nombre: "Paola Vara", foto: "assets/alumnos/paola_vara.jpeg" },
-        { nombre: "Amanda Condori", foto: "assets/alumnos/amanda_condori.jpeg" }
+        { nombre: "Sofía Cruz", foto: "assets/alumnos/sofia_cruz.jpeg" },
+        { nombre: "Rocío Vázquez", foto: "assets/alumnos/rocio_vazquez.jpeg" }
       ]
     },
     {
@@ -110,7 +109,7 @@ const RESPALDO = {
     },
     {
       hora: "16:20 a 17:00 hs", tipo: "institucional", etiqueta: "Cierre",
-      titulo: "Palabras de cierre, presentes y brindis",
+      titulo: "Palabras de cierre, entrega de presentes y brindis de camaradería",
       detalle: "Palabras de cierre, entrega de presentes conmemorativos y brindis de camaradería."
     }
   ],
