@@ -10,7 +10,7 @@ const RESPALDO = {
     coordenadas: "-24.2452793, -64.8829498",
     mapsUrl: "https://maps.app.goo.gl/TCKmpJyM82p8ZZG89",
     landingUrl: "https://sebasrs79.github.io/tic-ies9/",
-    mensajeWhatsapp: "¡Te invito al Ateneo de Residencia TIC 2026! Viernes 4 de diciembre, de 13:15 a 17:00 hs, en el IES N.º 9 «Juana Azurduy», San Pedro de Jujuy. Mirá la invitación completa: https://sebasrs79.github.io/ateneo-tic-2026/"
+    mensajeWhatsapp: "¡Te invito al Ateneo de Residencia TIC 2026! Viernes 4 de diciembre, de 13:15 a 17:00 hs, en el IES N.º 9 «Juana Azurduy», San Pedro de Jujuy. Mirá la invitación completa: https://sebasrs79.github.io/invitacionateneo/"
   },
   cronograma: [
     {
@@ -56,7 +56,7 @@ const RESPALDO = {
       detalle: "Presentación del informe de estrategias didácticas aplicadas en la práctica.",
       expositores: [
         { nombre: "Maria Giron", foto: "assets/alumnos/maria_giron.jpeg" },
-        { nombre: "Paola Nogales", foto: "assets/alumnos/paola_nogales.jpeg" }
+        { nombre: "Paola Nogales", foto: "assets/alumnos/Paola_Nogales.jpeg" }
       ]
     },
     {
@@ -64,7 +64,7 @@ const RESPALDO = {
       titulo: "Inclusión educativa y accesibilidad tecnológica",
       detalle: "Experiencias y abordajes inclusivos mediados por TIC en el aula.",
       expositores: [
-        { nombre: "Lina Ruiz", foto: "assets/alumnos/lina_ruiz.jpeg" },
+        { nombre: "Lina Ruiz", foto: "assets/alumnos/Lina_Ruiz.jpeg" },
         { nombre: "Silvina Ruiz", foto: "assets/alumnos/silvina_ruiz.jpeg" }
       ]
     },
@@ -73,7 +73,7 @@ const RESPALDO = {
       titulo: "Recursos didácticos de las TICs",
       detalle: "Selección, diseño e integración pedagógica de recursos digitales.",
       expositores: [
-        { nombre: "Soledad Gutierrez", foto: "assets/alumnos/soledad_gutierrez.jpeg" }
+        { nombre: "Soledad Gutierrez", foto: "assets/alumnos/Soledad_Gutierrez.jpeg" }
       ]
     },
     {
@@ -630,7 +630,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     calGoogle.href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
       + "&text=" + encodeURIComponent("Ateneo de Residencia TIC 2026 — IES N.º 9")
       + "&dates=" + fmt(ini) + "/" + fmt(fin)
-      + "&details=" + encodeURIComponent("Cierre del trayecto de formación docente inicial · 4.º año TIC. https://sebasrs79.github.io/ateneo-tic-2026/")
+      + "&details=" + encodeURIComponent("Cierre del trayecto de formación docente inicial · 4.º año TIC. https://sebasrs79.github.io/invitacionateneo/")
       + "&location=" + encodeURIComponent(ev.lugar);
   }
 
